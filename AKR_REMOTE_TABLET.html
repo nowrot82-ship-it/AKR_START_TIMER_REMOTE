@@ -454,8 +454,9 @@ function startOS(command){
  try{const k='akr_remote_storage_test';localStorage.setItem(k,'1');localStorage.removeItem(k)}
  catch{stopOS('BRAK PAMIĘCI LOKALNEJ');return}
  cancelTimers();activeCommand={id:command.id,crew:String(command.crew),os:command.os};
- running=true;countdownDeadline=performance.now()+30000;
- scheduledStartEpoch=Date.now()+30000;
+ //TIMER od ilu ma odliczac
+ running=true;countdownDeadline=performance.now()+10000;
+ scheduledStartEpoch=Date.now()+10000;
  $('detail').textContent=command.os+' · ZAŁOGA '+command.crew;
  status('ODLICZANIE DO STARTU');show('countdown');tick();
 }
