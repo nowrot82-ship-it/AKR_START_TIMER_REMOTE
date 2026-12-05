@@ -527,7 +527,7 @@ window.addEventListener('online',()=>scheduleSync(300));
 window.addEventListener('beforeunload',e=>{if(running||goVisible){e.preventDefault();e.returnValue=''}});
 // Po powrocie z tła nie pozwalamy na spóźnione GO bez pewnego nadzoru.
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&running)stopOS('TABLET W TLE');if(!document.hidden)scheduleSync(300)});
-updateClock();setInterval(updateClock,200);history();
+updateClock();setInterval(updateClock,20);history();
 </script>
 </body>
 </html>
