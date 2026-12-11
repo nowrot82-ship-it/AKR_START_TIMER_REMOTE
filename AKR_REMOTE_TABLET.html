@@ -455,8 +455,8 @@ function startOS(command){
  catch{stopOS('BRAK PAMIĘCI LOKALNEJ');return}
  cancelTimers();activeCommand={id:command.id,crew:String(command.crew),os:command.os};
  //TIMER od ilu ma odliczac
- running=true;countdownDeadline=performance.now()+10000;
- scheduledStartEpoch=Date.now()+10000;
+ running=true;countdownDeadline=performance.now()+5000;
+ scheduledStartEpoch=Date.now()+5000;
  $('detail').textContent=command.os+' · ZAŁOGA '+command.crew;
  status('ODLICZANIE DO STARTU');show('countdown');tick();
 }
